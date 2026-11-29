@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🎓</span>
+            <span>Campus<span class="logo-highlight">Find</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="#items" data-nav-type="lost">Lost Items</a>
+            <a href="#items" data-nav-type="found">Found Items</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="login-btn">Login</a>
+            <a href="register.html" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">YOUR CAMPUS RECOVERY HUB</span>
+
+            <h1>Lost something?<br>
+                <span>Let's find it together.</span>
+            </h1>
+
+            <p>
+                A simple and trusted place to report lost belongings,
+                discover found items, and reconnect people with
+                what matters to them.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="register.html" class="primary-btn">
+                    Report Lost Item →
+                </a>
+
+                <a href="#items" class="secondary-btn">
+                    Browse Found Items
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>24/7</h3>
+                    <p>Online Access</p>
+                </div>
+                <div>
+                    <h3>Campus</h3>
+                    <p>Community</p>
+                </div>
+                <div>
+                    <h3>Easy</h3>
+                    <p>Item Recovery</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-circle"></div>
+            <div class="hero-emoji">🎒</div>
+            <div class="floating-card card-one">
+                🔑 Keys found!
+            </div>
+            <div class="floating-card card-two">
+                💻 Laptop reported lost
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="section-heading">
+            <span>FIND YOUR BELONGINGS</span>
+            <h2>Search for an item</h2>
+            <p>Search by item name, category, or location.</p>
+        </div>
+
+        <div class="search-box">
+            <div class="search-input">
+                <span>🔍</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="What are you looking for?"
+                >
+            </div>
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Books">Books</option>
+                <option value="Bags">Bags</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button id="searchButton" class="search-btn">
+                Search Items
+            </button>
+        </div>
+    </section>
+
+    <!-- Lost and Found Categories -->
+    <section class="category-section" id="items">
+        <div class="section-heading">
+            <span>EXPLORE LISTINGS</span>
+            <h2>What are you looking for?</h2>
+            <p>Browse items reported by your campus community.</p>
+        </div>
+
+        <div class="category-cards">
+            <button class="category-card lost-card" data-type="lost">
+                <span class="category-icon">🔎</span>
+                <h3>Lost Items</h3>
+                <p>Find something you have lost.</p>
+                <span class="category-link">Explore Lost Items →</span>
+            </button>
+
+            <button class="category-card found-card" data-type="found">
+                <span class="category-icon">🎁</span>
+                <h3>Found Items</h3>
+                <p>Check items discovered on campus.</p>
+                <span class="category-link">Explore Found Items →</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Recently Reported Items -->
+    <section class="recent-section">
+        <div class="recent-heading">
+            <div>
+                <span>RECENT UPDATES</span>
+                <h2>Recently reported items</h2>
+                <p>Explore the latest lost and found reports.</p>
+            </div>
+
+            <button id="showAllButton" class="view-all">
+                View All Items →
+            </button>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-type="all">All Items</button>
+            <button class="filter-btn" data-type="lost">Lost Items</button>
+            <button class="filter-btn" data-type="found">Found Items</button>
+        </div>
+
+        <div class="item-grid" id="itemGrid">
+            <!-- JavaScript will display items here -->
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No matching items found. Try another search.
+        </p>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div>
+            <span>OUR PURPOSE</span>
+            <h2>Small actions can make a big difference.</h2>
+            <p>
+                Our Campus Lost and Found Portal helps students
+                report missing belongings and return found items
+                to their rightful owners. Together, we can make
+                our campus a more helpful community.
+            </p>
+        </div>
+
+        <a href="register.html" class="primary-btn">
+            Join Our Community →
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="index.html" class="logo">
+            🎓 Campus<span class="logo-highlight">Find</span>
+        </a>
+
+        <p>Helping campus belongings find their way home.</p>
+        <p class="copyright">
+            © 2026 Campus Lost & Found Portal. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
